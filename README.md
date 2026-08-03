@@ -15,16 +15,6 @@ I treat **LeetCode** as a challenge and love learning data structures through pr
 </picture>
 <br>
 
-<p align="center">
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mat-hew-24&theme=aura_dark" alt="Repos per Language"/>
-  &nbsp;
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mat-hew-24&theme=aura_dark" alt="Most Commit Language"/>
-  &nbsp;
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mat-hew-24&theme=aura_dark" alt="Profile Stats"/>
-</p>
-
-<br>
-
 <div align="center">
   <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora" />
   <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="Arch" />
@@ -69,37 +59,3 @@ I treat **LeetCode** as a challenge and love learning data structures through pr
 </p>
 <br>
 
-<div align="center">
-
-### eat ate eaten
-
-</div>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg">
-  <img src="./dist/github-snake.svg" alt="GitHub contribution snake">
-</picture>
-
-</div>
-
-<div align="center">
-
-# My Leetcode Stats
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/mat_hew_24?theme=forest&font=source_code_pro)
-
-</div>
-
-<div align="center">
-
-![Binary Sunset](./dump/binary-sunset-star-wars.gif)
-
-</div>
-
-<div align="center">
-
-# MAY THE FORCE BE WITH YOU...
-
-</div>
