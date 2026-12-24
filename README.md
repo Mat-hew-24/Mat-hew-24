@@ -6,11 +6,12 @@
 
 I build **Linux utilities** and **real-time web applications**. I use C and C++ for systems programming, Python and Bash for automation, and TypeScript for web development.
 
-I enjoy customizing my Linux desktop, studying how operating systems boot, and solving problems on [LeetCode](https://leetcode.com/u/mat_hew_24/).
+I’m particularly interested in operating systems, networking, and database internals.
 
-- **Linux** · Arch Linux, Fedora, NixOS
-- **Web** · React, Next.js, Vue, Node.js, Socket.IO, FastAPI
-- **Data and deployment** · PostgreSQL, MySQL, Docker, Nginx
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/stack-mobile.svg">
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack — C, C++, Python, Bash, JavaScript, TypeScript, React, Next.js, Vue.js, Node.js, Socket.IO, FastAPI, Linux, Git, Docker, Nginx, PostgreSQL, and MySQL">
+</picture>
 
 ## <img src="./assets/activity.svg" width="26" alt=""> Contributions
 
