@@ -1,61 +1,22 @@
-# 👋 Hi, I'm Abhinav
-
-## 💻 Developer | 🐧 Linux Enthusiast
-
-I'm a developer diving deep into **system programming**, **web development**, and **automation scripting**. I enjoy building real-world projects, contributing to open source, and exploring **operating systems**.
-
-I treat **LeetCode** as a challenge and love learning data structures through problem-solving.
-
-<br>
-
-<picture decoding="async" loading="lazy">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mat-hew-24/Mat-hew-24/output/github-stats.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mat-hew-24/Mat-hew-24/output/github-stats-crt.png">
-  <img alt="github stats" src="https://pixel-profile.vercel.app/api/github-stats?username=Mat-hew-24&screen_effect=false&theme=crt&dithering=true">
-</picture>
-<br>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora" />
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="Arch" />
-  <img src="https://img.shields.io/badge/NixOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white" alt="Nix" />
-</div>
-
-<h2 align="center">⚡ Tech Arsenal</h2>
-
-<div align="center" width="100">
-  <img src="https://img.shields.io/badge/Socket.io-010101?&style=for-the-badge&logo=Socket.io&logoColor=white" alt="Socket.io"/>
-  <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white"  alt="Bash"/>
-  <img src="https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="NextJS" />
-  <img src="https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/strapi-2F2E8B?style=for-the-badge&logo=strapi&logoColor=white" alt="Strapi"/>
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="tailwind"/>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"  alt="MySQL"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"  alt="C"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"  alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
-  <img src="https://img.shields.io/badge/Bitbucket-0747a6?style=for-the-badge&logo=bitbucket&logoColor=white"  alt="Bitbucket"/>
-  <img src="https://img.shields.io/badge/fastapi-109989?style=for-the-badge&logo=FASTAPI&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"  alt="CSS"/>
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"  alt="Bootstrap"/>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"  alt="HTML"/>
-  <img src="https://img.shields.io/badge/Chart%20js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white"  alt="ChartJS"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white"  alt="Postman"/>
-  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue"  alt="Python"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgsql"/>
-  <img src="https://img.shields.io/badge/Vue%20js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/sanity-F03E2F?style=for-the-badge&logo=sanity&logoColor=white" alt="Sanity"/>
-</div>
-
-<h2 align="center">🏗️ Contribution Architecture</h2>
 <p align="center">
-  <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Mat-hew-24&year=2026&width=1200&height=700&stats=true&credit=true&theme=neon" alt="Contributions" width="100%"/>
+  <img src="./dist/activity.svg" width="100%" alt="GitHub activity over the past year, including active days, contributions, commits, and pull requests">
 </p>
-<br>
 
+## <img src="./assets/about.svg" width="26" alt=""> About me
+
+I build **Linux utilities** and **real-time web applications**. I use C and C++ for systems programming, Python and Bash for automation, and TypeScript for web development.
+
+I enjoy customizing my Linux desktop, studying how operating systems boot, and solving problems on [LeetCode](https://leetcode.com/u/mat_hew_24/).
+
+- **Linux** · Arch Linux, Fedora, NixOS
+- **Web** · React, Next.js, Vue, Node.js, Socket.IO, FastAPI
+- **Data and deployment** · PostgreSQL, MySQL, Docker, Nginx
+
+## <img src="./assets/activity.svg" width="26" alt=""> Contributions
+
+<img src="./dist/contributions.png" width="100%" alt="Isometric view of daily GitHub contributions and streaks over the past year">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg">
+  <img src="./dist/github-snake.svg" width="100%" alt="A red snake moving through my GitHub contribution calendar">
+</picture>
