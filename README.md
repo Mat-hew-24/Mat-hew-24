@@ -1,5 +1,9 @@
 <p align="center">
   <img src="./dist/activity.svg" width="100%" alt="GitHub activity over the past year, including active days, contributions, commits, and pull requests">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/light-strip-static.svg">
+    <img src="./assets/light-strip.svg" width="100%" alt="">
+  </picture>
 </p>
 
 ## <img src="./assets/about.svg" width="26" alt=""> About me
